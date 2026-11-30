@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://shrome.com/sitemap.xml
