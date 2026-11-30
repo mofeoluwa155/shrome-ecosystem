@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b18">
+  <meta name="description" content="Meet SHROME: a connected technology ecosystem bringing search, AI, communication, cloud, collaboration and developer tools into one experience.">
+  <meta property="og:title" content="SHROME — One ecosystem. Endless possibilities.">
+  <meta property="og:description" content="A new connected technology ecosystem, designed to help people and businesses move ideas forward.">
+  <meta property="og:type" content="website">
+  <title>SHROME — One ecosystem. Endless possibilities.</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#070b18;--bg2:#0b1022;--panel:#10182b;--panel2:#111d35;--line:rgba(169,190,235,.13);--text:#f4f7ff;--muted:#9baac5;--blue:#22c7f2;--violet:#8b5cf6;--cyan:#54e6ff;--max:1180px;--radius:22px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;background:radial-gradient(ellipse at 78% -12%,rgba(52,70,170,.22),transparent 34%),radial-gradient(ellipse at 3% 31%,rgba(10,112,160,.1),transparent 34%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    button,input,textarea,select{font:inherit}
+    button,a{-webkit-tap-highlight-color:transparent}
+    .container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#9defff;font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:22px;height:1px;background:linear-gradient(90deg,var(--blue),var(--violet))}
+    .section{padding:112px 0;position:relative}
+    .section-heading{max-width:690px;margin-bottom:44px}
+    .section-heading h2{font:600 clamp(2rem,4vw,3.25rem)/1.12 "Space Grotesk",sans-serif;letter-spacing:-.045em;margin:17px 0 14px}
+    .section-heading p{color:var(--muted);font-size:1.06rem;max-width:610px;margin:0}
+    .gradient-text{background:linear-gradient(105deg,#fff 5%,#9beeff 47%,#a995ff 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:999px;border:1px solid transparent;font-weight:700;font-size:.94rem;transition:transform .2s ease,border-color .2s ease,background .2s ease;cursor:pointer}
+    .btn:hover{transform:translateY(-2px)}
+    .btn-primary{color:#06101f;background:linear-gradient(105deg,#42dcfa,#8a78ff);box-shadow:0 10px 36px rgba(46,189,244,.17)}
+    .btn-secondary{background:rgba(255,255,255,.035);border-color:var(--line);color:#e8efff}
+    .btn-secondary:hover{border-color:rgba(84,230,255,.45);background:rgba(84,230,255,.06)}
+    .arrow{font-size:1.15em;line-height:1}
+    .site-header{height:78px;position:sticky;top:0;z-index:30;background:rgba(7,11,24,.76);backdrop-filter:blur(18px);border-bottom:1px solid rgba(177,198,239,.09)}
+    .nav-wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:26px}
+    .brand{display:flex;align-items:center;gap:11px;font:700 1.35rem "Space Grotesk",sans-serif;letter-spacing:.095em}
+    .brand-mark{width:32px;height:32px;display:block;flex:none}
+    .nav-links{display:flex;align-items:center;gap:29px;color:#b6c1d7;font-size:.89rem}
+    .nav-links a{transition:color .2s}
+    .nav-links a:hover{color:white}
+    .nav-actions{display:flex;align-items:center;gap:12px}
+    .nav-actions .btn{padding:10px 16px;font-size:.85rem}
+    .menu-toggle{display:none;border:1px solid var(--line);background:transparent;color:white;width:42px;height:42px;border-radius:12px;cursor:pointer;font-size:1.25rem}
+    .hero{min-height:690px;padding:88px 0 74px;display:flex;align-items:center;overflow:hidden;position:relative}
+    .hero:before{content:"";position:absolute;width:640px;height:640px;border-radius:50%;right:-200px;top:10px;background:radial-gradient(circle,rgba(26,119,220,.17),rgba(94,55,220,.08) 38%,transparent 68%);pointer-events:none}
+    .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:54px;position:relative}
+    .hero-copy{max-width:610px}
+    .hero-kicker{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border-radius:999px;background:rgba(77,195,242,.075);border:1px solid rgba(77,195,242,.2);color:#b9efff;font-size:.78rem;font-weight:600}
+    .status-dot{width:7px;height:7px;background:#4fe0c1;border-radius:50%;box-shadow:0 0 12px #4fe0c1}
+    h1{font:600 clamp(3.1rem,6.3vw,5.6rem)/.99 "Space Grotesk",sans-serif;letter-spacing:-.07em;margin:25px 0 22px}
+    .hero-copy>p{color:#aebbd2;font-size:1.1rem;max-width:550px;line-height:1.75;margin:0}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:31px}
+    .hero-proof{display:flex;align-items:center;gap:12px;color:#8393b2;font-size:.81rem;margin-top:27px}
+    .proof-line{width:30px;height:1px;background:linear-gradient(90deg,var(--blue),transparent)}
+    .visual-wrap{position:relative;min-width:0}
+    .visual-glow{position:absolute;inset:12% 6%;background:linear-gradient(135deg,rgba(20,190,239,.18),rgba(128,87,255,.18));filter:blur(55px);border-radius:50%}
+    .product-window{position:relative;padding:18px;border-radius:26px;background:linear-gradient(145deg,rgba(22,34,59,.96),rgba(10,17,34,.95));border:1px solid rgba(164,196,255,.2);box-shadow:0 38px 100px rgba(0,0,0,.45),inset 0 1px rgba(255,255,255,.08);transform:perspective(1100px) rotateY(-7deg) rotateX(3deg)}
+    .window-top{display:flex;align-items:center;justify-content:space-between;padding:1px 3px 17px;border-bottom:1px solid var(--line)}
+    .window-dots{display:flex;gap:6px}.window-dots i{width:7px;height:7px;border-radius:50%;background:#44516c}
+    .window-label{font-size:.68rem;letter-spacing:.12em;color:#7184a5;text-transform:uppercase}
+    .window-avatar{width:25px;height:25px;border-radius:9px;background:linear-gradient(135deg,#20c7ef,#865bff);display:grid;place-items:center;font-size:.72rem;font-weight:700;color:#071023}
+    .window-body{padding:22px 5px 5px}
+    .window-greeting{font:600 1.48rem "Space Grotesk",sans-serif;letter-spacing:-.04em}
+    .window-sub{font-size:.77rem;color:#8292af;margin-top:3px}
+    .searchbar{display:flex;align-items:center;gap:10px;margin:19px 0 16px;padding:13px 14px;border-radius:13px;background:#0a1224;border:1px solid rgba(119,178,227,.2);color:#8192b0;font-size:.8rem}
+    .search-icon{color:#4cdcf5;font-size:1.05rem}
+    .window-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .mini-card{min-height:105px;padding:13px;border-radius:14px;background:linear-gradient(145deg,rgba(28,47,78,.78),rgba(15,26,49,.85));border:1px solid rgba(161,190,231,.1)}
+    .mini-icon{width:29px;height:29px;border-radius:9px;background:rgba(46,201,237,.13);display:grid;place-items:center;color:#5ae2f7;margin-bottom:12px}
+    .mini-card:nth-child(2) .mini-icon,.mini-card:nth-child(4) .mini-icon{background:rgba(146,104,255,.15);color:#b79cff}
+    .mini-card strong{display:block;font-size:.78rem}.mini-card small{display:block;color:#8393ad;font-size:.67rem;margin-top:3px}
+    .window-bottom{display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding:11px 12px;border-radius:12px;background:rgba(45,206,223,.055);border:1px solid rgba(45,206,223,.13);color:#a4eaf2;font-size:.7rem}
+    .float-tag{position:absolute;display:flex;align-items:center;gap:9px;padding:11px 14px;border:1px solid rgba(173,204,255,.2);background:rgba(12,23,44,.9);backdrop-filter:blur(12px);box-shadow:0 14px 34px rgba(0,0,0,.3);border-radius:14px;font-size:.73rem;color:#dce8fb}
+    .float-tag span{width:8px;height:8px;border-radius:50%;background:#8e78ff;box-shadow:0 0 10px #8e78ff}
+    .float-one{left:-28px;top:22%}.float-two{right:-25px;bottom:14%}
+    .trust-strip{padding:19px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(12,19,37,.6)}
+    .trust-inner{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap}
+    .trust-intro{font-size:.76rem;color:#71819f;letter-spacing:.08em;text-transform:uppercase}
+    .trust-item{display:flex;align-items:center;gap:9px;color:#b3c1d9;font-size:.82rem}
+    .trust-item b{color:#fff;font-weight:600}
+    .trust-icon{color:#56dff7;font-size:1rem}
+    .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .service-card{position:relative;min-height:220px;padding:25px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(18,29,51,.82),rgba(11,17,33,.7));overflow:hidden;transition:transform .25s,border-color .25s,background .25s}
+    .service-card:hover{transform:translateY(-5px);border-color:rgba(74,208,241,.38);background:linear-gradient(145deg,rgba(21,42,69,.92),rgba(12,19,38,.82))}
+    .service-card:after{content:"";position:absolute;width:130px;height:130px;right:-65px;bottom:-75px;border-radius:50%;background:rgba(33,179,239,.09);filter:blur(15px)}
+    .service-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:13px;color:#5adcf3;background:rgba(52,205,241,.1);border:1px solid rgba(67,203,237,.12);font-size:1.2rem}
+    .service-card:nth-child(2n) .service-icon{color:#b09aff;background:rgba(144,103,255,.11);border-color:rgba(144,103,255,.14)}
+    .service-card h3{font:600 1.18rem "Space Grotesk",sans-serif;margin:19px 0 7px}
+    .service-card p{font-size:.88rem;color:#98a8c2;margin:0;max-width:310px}
+    .service-status{display:inline-flex;margin-top:16px;color:#8fa0bf;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase}
+    .two-col{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+    .about-panel{padding:31px;border-radius:24px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(19,33,60,.85),rgba(10,17,34,.9));position:relative;overflow:hidden}
+    .about-panel:before{content:"";position:absolute;width:230px;height:230px;border-radius:50%;right:-80px;top:-110px;background:rgba(85,90,242,.15);filter:blur(18px)}
+    .about-panel h3{position:relative;font:600 1.6rem "Space Grotesk",sans-serif;margin:0 0 22px}
+    .principle{display:flex;gap:14px;padding:15px 0;border-top:1px solid var(--line);position:relative}
+    .principle-number{color:#54dff7;font:600 .8rem "Space Grotesk",sans-serif;padding-top:2px}
+    .principle strong{display:block;font-size:.9rem}.principle p{margin:4px 0 0;color:#94a5c2;font-size:.82rem}
+    .about-copy h2{font:600 clamp(2.1rem,4.1vw,3.35rem)/1.1 "Space Grotesk",sans-serif;letter-spacing:-.05em;margin:16px 0}
+    .about-copy>p{color:var(--muted);font-size:1rem;line-height:1.8}
+    .values{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}
+    .value-pill{padding:8px 12px;border-radius:999px;border:1px solid var(--line);color:#c2d0e7;font-size:.75rem;background:rgba(255,255,255,.025)}
+    .journey-section{background:linear-gradient(180deg,transparent,rgba(13,21,42,.58),transparent)}
+    .journey-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .journey-step{padding:23px 21px;border:1px solid var(--line);border-radius:18px;background:rgba(15,24,45,.64)}
+    .journey-step .step{font:600 .76rem "Space Grotesk",sans-serif;color:#57dff6}
+    .journey-step h3{font:600 1.05rem "Space Grotesk",sans-serif;margin:17px 0 7px}
+    .journey-step p{font-size:.82rem;color:#93a3bd;margin:0}
+    .stories-box{padding:40px;border:1px solid rgba(93,174,238,.2);border-radius:24px;background:radial-gradient(circle at 90% 0%,rgba(113,78,230,.14),transparent 36%),linear-gradient(145deg,rgba(16,30,55,.9),rgba(10,17,33,.9));display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .stories-copy{max-width:650px}
+    .stories-copy h3{font:600 1.6rem "Space Grotesk",sans-serif;margin:0 0 10px}
+    .stories-copy p{color:#9aaac3;margin:0;font-size:.94rem}
+    .stories-note{flex:none;border:1px solid rgba(103,225,242,.22);background:rgba(58,200,225,.07);padding:12px 15px;border-radius:12px;color:#b1eef3;font-size:.76rem}
+    .contact-section{padding-top:80px}
+    .contact-card{display:grid;grid-template-columns:.85fr 1.15fr;border:1px solid rgba(112,169,235,.2);border-radius:26px;overflow:hidden;background:linear-gradient(125deg,rgba(20,38,68,.9),rgba(10,17,34,.96))}
+    .contact-copy{padding:42px;background:radial-gradient(circle at 15% 15%,rgba(37,186,231,.13),transparent 42%)}
+    .contact-copy h2{font:600 clamp(2rem,3.4vw,2.9rem)/1.1 "Space Grotesk",sans-serif;letter-spacing:-.05em;margin:17px 0}
+    .contact-copy p{color:#a0b1cb;font-size:.92rem}
+    .contact-points{display:grid;gap:13px;margin-top:30px}
+    .contact-point{display:flex;align-items:center;gap:11px;color:#c1cfe5;font-size:.82rem}
+    .contact-point i{font-style:normal;color:#59dff4}
+    .contact-form{padding:42px;display:grid;grid-template-columns:1fr 1fr;gap:15px;align-content:center}
+    .field{display:grid;gap:7px}.field.full{grid-column:1/-1}
+    .field label{font-size:.76rem;color:#bdc9de;font-weight:600}
+    .field input,.field textarea,.field select{width:100%;border:1px solid rgba(164,190,232,.19);border-radius:11px;background:rgba(5,12,26,.55);color:#f5f8ff;padding:12px 13px;outline:none;min-height:45px}
+    .field textarea{min-height:108px;resize:vertical}
+    .field input:focus,.field textarea:focus,.field select:focus{border-color:#42cde9;box-shadow:0 0 0 3px rgba(66,205,233,.1)}
+    .field select option{background:#10182b}
+    .form-foot{grid-column:1/-1;display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:4px}
+    .form-note{font-size:.72rem;color:#788ba9;line-height:1.45}
+    .form-status{grid-column:1/-1;color:#a8eaf0;font-size:.8rem;min-height:20px}
+    .footer{padding:33px 0 26px;border-top:1px solid var(--line);background:rgba(5,9,19,.55)}
+    .footer-top{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-bottom:26px}
+    .footer-tagline{color:#8292ac;font-size:.8rem;margin-top:5px}
+    .footer-links{display:flex;gap:21px;flex-wrap:wrap;color:#9eacc4;font-size:.8rem}
+    .footer-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-top:17px;border-top:1px solid var(--line);color:#657692;font-size:.72rem}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:980px){.hero-grid{gap:30px}.float-one{left:-10px}.float-two{right:-8px}.nav-links{gap:18px}.two-col{gap:35px}.contact-copy,.contact-form{padding:30px}}
+    @media(max-width:760px){.container{width:min(100% - 34px,var(--max))}.section{padding:78px 0}.site-header{height:70px}.menu-toggle{display:grid;place-items:center}.nav-links{display:none;position:absolute;top:69px;left:0;right:0;padding:15px 22px 22px;background:rgba(7,11,24,.98);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.05)}.nav-actions .btn{display:none}.hero{padding:70px 0 58px;min-height:auto}.hero-grid{grid-template-columns:1fr;gap:48px}.hero-copy{max-width:100%}h1{font-size:clamp(3.1rem,13vw,5rem)}.visual-wrap{max-width:570px;margin:auto;width:100%}.product-window{transform:none}.float-one{left:-9px;top:15%}.float-two{right:-5px;bottom:9%}.trust-inner{justify-content:flex-start}.trust-intro{width:100%}.services-grid{grid-template-columns:repeat(2,1fr)}.two-col{grid-template-columns:1fr;gap:35px}.journey-grid{grid-template-columns:repeat(2,1fr)}.stories-box{padding:28px;align-items:flex-start;flex-direction:column}.contact-card{grid-template-columns:1fr}.contact-copy,.contact-form{padding:29px}.footer-top{align-items:flex-start;flex-direction:column}}
+    @media(max-width:480px){.services-grid,.journey-grid{grid-template-columns:1fr}.service-card{min-height:190px}.hero-actions .btn{width:100%}.product-window{padding:13px}.window-body{padding-top:17px}.float-tag{font-size:.65rem;padding:9px 10px}.float-one{left:-4px}.float-two{right:-4px}.contact-form{grid-template-columns:1fr}.field.full,.form-foot,.form-status{grid-column:1}.contact-copy,.contact-form{padding:24px}.footer-links{gap:14px}.footer-bottom{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="SHROME home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="brandGradient" x1="7" y1="5" x2="57" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#42e2fb"/><stop offset=".48" stop-color="#2468ef"/><stop offset="1" stop-color="#a43cff"/></linearGradient></defs><path d="M49 7 18 24c-7 4-8 13-1 17l10 6 15-9-10-6 17-9c8-5 8-13 0-16Z" fill="url(#brandGradient)"/><path d="m15 57 31-17c8-5 8-14 0-18l-9-5-15 9 9 5-18 10c-8 5-7 13 2 16Z" fill="url(#brandGradient)"/></svg>
+        <span>SHROME</span>
+      </a>
+      <nav class="nav-links" id="primary-navigation" aria-label="Primary navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#stories">Stories</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions"><a class="btn btn-primary" href="#contact">Request a conversation <span class="arrow">↗</span></a><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">☰</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker"><span class="status-dot"></span> Introducing a connected technology vision</div>
+          <h1>One ecosystem.<br><span class="gradient-text">Endless possibilities.</span></h1>
+          <p>Search, intelligence, communication, cloud and creation — SHROME is bringing the tools people and businesses rely on into one more connected experience.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="#services">Explore the ecosystem <span class="arrow">↗</span></a><a class="btn btn-secondary" href="#contact">Talk with us</a></div>
+          <div class="hero-proof"><span class="proof-line"></span> Built around useful technology, open opportunity and human ideas.</div>
+        </div>
+        <div class="visual-wrap" aria-label="Illustrative preview of connected SHROME products">
+          <div class="visual-glow"></div>
+          <div class="float-tag float-one"><span></span> Connected by design</div>
+          <div class="product-window">
+            <div class="window-top"><div class="window-dots"><i></i><i></i><i></i></div><div class="window-label">The SHROME ecosystem · concept preview</div><div class="window-avatar">S</div></div>
+            <div class="window-body">
+              <div class="window-greeting">Good ideas start somewhere.</div>
+              <div class="window-sub">Imagine your digital tools working better together.</div>
+              <div class="searchbar"><span class="search-icon">⌕</span><span>Explore an idea, question or possibility...</span><span style="margin-left:auto;color:#526a8d">↵</span></div>
+              <div class="window-grid">
+                <div class="mini-card"><div class="mini-icon">⌕</div><strong>Search</strong><small>Discover information</small></div>
+                <div class="mini-card"><div class="mini-icon">✧</div><strong>AI</strong><small>Understand and create</small></div>
+                <div class="mini-card"><div class="mini-icon">▱</div><strong>Workspace</strong><small>Bring work together</small></div>
+                <div class="mini-card"><div class="mini-icon">☁</div><strong>Drive</strong><small>Keep things organised</small></div>
+              </div>
+              <div class="window-bottom"><span>✦ One connected experience</span><span>Concept preview</span></div>
+            </div>
+          </div>
+          <div class="float-tag float-two"><span></span> Made for what comes next</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip"><div class="container trust-inner"><span class="trust-intro">A connected vision across</span><span class="trust-item"><span class="trust-icon">⌕</span><b>Discovery</b></span><span class="trust-item"><span class="trust-icon">✧</span><b>Intelligence</b></span><span class="trust-item"><span class="trust-icon">▱</span><b>Productivity</b></span><span class="trust-item"><span class="trust-icon">⌘</span><b>Development</b></span><span class="trust-item"><span class="trust-icon">◎</span><b>Connection</b></span></div></div>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">The ecosystem</span><h2>Six connected ideas.<br><span class="gradient-text">One bigger picture.</span></h2><p>Each product has a clear purpose. Together, they form the foundation of a technology ecosystem designed to make everyday digital work feel more connected.</p></div>
+        <div class="services-grid">
+          <article class="service-card reveal"><div class="service-icon">⌕</div><h3>SHROME Search</h3><p>A place to discover useful information, explore questions and find your next direction.</p><span class="service-status">Planned product</span></article>
+          <article class="service-card reveal"><div class="service-icon">✧</div><h3>SHROME AI</h3><p>An intelligent assistant designed to help people research, understand, plan and create.</p><span class="service-status">Planned product</span></article>
+          <article class="service-card reveal"><div class="service-icon">✉</div><h3>SHROME Mail</h3><p>Communication for personal projects, teams and the relationships that move work forward.</p><span class="service-status">Planned product</span></article>
+          <article class="service-card reveal"><div class="service-icon">☁</div><h3>SHROME Drive</h3><p>A home for files, documents and digital work, with room to grow as needs change.</p><span class="service-status">Planned product</span></article>
+          <article class="service-card reveal"><div class="service-icon">▦</div><h3>SHROME Workspace</h3><p>Tools to organise ideas, create content and collaborate around shared goals.</p><span class="service-status">Planned product</span></article>
+          <article class="service-card reveal"><div class="service-icon">〈/〉</div><h3>SHROME Developer</h3><p>A toolkit for builders turning questions, experiments and ambitious ideas into software.</p><span class="service-status">Planned product</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container two-col">
+        <div class="about-panel reveal">
+          <h3>What guides the way we build</h3>
+          <div class="principle"><span class="principle-number">01</span><div><strong>Useful by default</strong><p>Technology should solve real problems, not create extra steps.</p></div></div>
+          <div class="principle"><span class="principle-number">02</span><div><strong>Accessible to more people</strong><p>Our direction is to keep essential tools free, with optional upgrades for advanced needs.</p></div></div>
+          <div class="principle"><span class="principle-number">03</span><div><strong>Better together</strong><p>Connected products should make it easier to move from discovery to action.</p></div></div>
+          <div class="principle"><span class="principle-number">04</span><div><strong>Built with responsibility</strong><p>Trust, safety and clear choices should shape the experience from the start.</p></div></div>
+        </div>
+        <div class="about-copy reveal">
+          <span class="eyebrow">Why SHROME</span>
+          <h2>Technology should open doors, <span class="gradient-text">not add barriers.</span></h2>
+          <p>SHROME is an early-stage vision for a global technology ecosystem. We believe people should be able to access genuinely useful digital tools, while individuals and organisations that need more capacity or advanced capabilities can choose to upgrade.</p>
+          <p>Advertising may help support free access. Our aim is to make it relevant and clearly distinguished from the experience people came to use.</p>
+          <div class="values"><span class="value-pill">Innovation</span><span class="value-pill">Accessibility</span><span class="value-pill">Security</span><span class="value-pill">Collaboration</span><span class="value-pill">Opportunity</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">A connected workflow</span><h2>From a first question<br>to <span class="gradient-text">a finished idea.</span></h2><p>The long-term ambition is to let people move naturally between the tools they need, without losing the thread of their work.</p></div>
+        <div class="journey-grid">
+          <article class="journey-step reveal"><span class="step">STEP 01</span><h3>Discover</h3><p>Find information, inspiration and new possibilities.</p></article>
+          <article class="journey-step reveal"><span class="step">STEP 02</span><h3>Understand</h3><p>Use intelligent tools to explore ideas and make sense of them.</p></article>
+          <article class="journey-step reveal"><span class="step">STEP 03</span><h3>Create</h3><p>Turn what you have learned into documents, plans and projects.</p></article>
+          <article class="journey-step reveal"><span class="step">STEP 04</span><h3>Collaborate</h3><p>Share work and bring the right people into the process.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stories">
+      <div class="container">
+        <div class="section-heading reveal"><span class="eyebrow">Community & stories</span><h2>Built in the open.<br><span class="gradient-text">Improved with people.</span></h2><p>We are preparing the first hands-on experience. As SHROME develops, this is where verified feedback, customer stories and community perspectives will appear.</p></div>
+        <div class="stories-box reveal"><div class="stories-copy"><h3>The first chapter is still being written.</h3><p>There are no customer testimonials to publish yet. We would rather share honest progress than invent endorsements. Interested individuals and organisations can help shape what comes next.</p></div><div class="stories-note">Early-stage project · Inviting feedback</div></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy"><span class="eyebrow">Start a conversation</span><h2>Have an idea for <span class="gradient-text">what comes next?</span></h2><p>Tell us what you would like to see from SHROME, or register your interest in a future product demonstration.</p><div class="contact-points"><div class="contact-point"><i>✦</i><span>Discuss a business or partnership idea</span></div><div class="contact-point"><i>✦</i><span>Share feedback on the ecosystem</span></div><div class="contact-point"><i>✦</i><span>Express interest in a product preview</span></div></div></div>
+          <form class="contact-form" id="contact-form">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Name" required></div>
+            <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+            <div class="field"><label for="organisation">Company or organisation</label><input id="organisation" name="organisation" autocomplete="organization" placeholder="Optional"></div>
+            <div class="field"><label for="interest">I am interested in</label><select id="interest" name="interest"><option>Product demonstration</option><option>Business partnership</option><option>Providing feedback</option><option>Something else</option></select></div>
+            <div class="field full"><label for="message">Your message</label><textarea id="message" name="message" placeholder="Tell us a little about what you have in mind..." required></textarea></div>
+            <div class="form-foot"><button class="btn btn-primary" type="submit">Prepare enquiry <span class="arrow">↗</span></button><span class="form-note">This preview form is not connected to an inbox yet. Enquiry delivery will be enabled after SHROME configures a verified contact address.</span></div>
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div><a class="brand" href="#home"><svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="footerGradient" x1="7" y1="5" x2="57" y2="60" gradientUnits="userSpaceOnUse"><stop stop-color="#42e2fb"/><stop offset=".48" stop-color="#2468ef"/><stop offset="1" stop-color="#a43cff"/></linearGradient></defs><path d="M49 7 18 24c-7 4-8 13-1 17l10 6 15-9-10-6 17-9c8-5 8-13 0-16Z" fill="url(#footerGradient)"/><path d="m15 57 31-17c8-5 8-14 0-18l-9-5-15 9 9 5-18 10c-8 5-7 13 2 16Z" fill="url(#footerGradient)"/></svg><span>SHROME</span></a><div class="footer-tagline">One ecosystem. Endless possibilities.</div></div>
+        <nav class="footer-links" aria-label="Footer navigation"><a href="#about">About</a><a href="#services">Services</a><a href="#stories">Stories</a><a href="#contact">Contact</a></nav>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> SHROME. A technology ecosystem in development.</span><span>Smarter tools. A better future.</span></div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector("#menu-toggle");
+    const nav = document.querySelector("#primary-navigation");
+    menuToggle.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+      menuToggle.textContent = isOpen ? "×" : "☰";
+    });
+    nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      nav.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation menu");
+      menuToggle.textContent = "☰";
+    }));
+    document.querySelector("#year").textContent = new Date().getFullYear();
+    const revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll(".reveal").forEach(element => revealObserver.observe(element));
+    document.querySelector("#contact-form").addEventListener("submit", event => {
+      event.preventDefault();
+      document.querySelector("#form-status").textContent = "Thanks — the form layout is ready, but enquiries are not being sent yet. A verified SHROME contact inbox must be connected before this form can collect live leads.";
+    });
+  </script>
+</body>
+</html>
