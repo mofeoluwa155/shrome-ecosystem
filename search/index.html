@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080d1b">
+<meta name="description" content="Explore SHROME Search and the SHROME AI research assistant preview.">
+<title>SHROME Search & AI — Explore knowledge</title><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080d1b;--panel:#101a30;--line:rgba(166,190,235,.14);--text:#f4f7ff;--muted:#9baac5;--max:1120px}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -15%,rgba(75,75,190,.2),transparent 35%),var(--bg);color:var(--text);font:16px/1.6 "DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 36px));margin:auto}.top{height:74px;border-bottom:1px solid var(--line);background:rgba(8,13,27,.86);position:sticky;top:0;z-index:9;backdrop-filter:blur(18px)}.top-inner{height:100%;display:flex;justify-content:space-between;align-items:center}.brand{display:flex;align-items:center;gap:10px;font:700 1.2rem "Space Grotesk";letter-spacing:.1em}.brand img{width:31px;height:31px}.back{color:#aab8d0;font-size:.9rem}.back:hover{color:white}.hero{padding:62px 0 38px;text-align:center}.tag{display:inline-flex;gap:8px;align-items:center;padding:6px 11px;border:1px solid rgba(60,207,238,.25);border-radius:999px;background:rgba(46,186,224,.07);color:#b1effa;font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700}.tag i{width:7px;height:7px;border-radius:50%;background:#50e1bd;box-shadow:0 0 10px #50e1bd}.hero h1{font:600 clamp(2.7rem,6vw,4.5rem)/1.06 "Space Grotesk";letter-spacing:-.06em;margin:19px 0 11px}.grad{background:linear-gradient(100deg,#fff,#9beeff 50%,#ad92ff);background-clip:text;color:transparent}.hero p{max-width:680px;margin:0 auto;color:var(--muted);font-size:1.02rem}.search-box{max-width:790px;margin:30px auto 0;padding:8px;display:flex;gap:8px;border:1px solid rgba(96,195,237,.26);border-radius:18px;background:rgba(14,25,46,.95);box-shadow:0 18px 55px rgba(0,0,0,.25),0 0 45px rgba(40,182,222,.08)}.search-box input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:white;padding:13px 16px}.search-box input::placeholder{color:#7183a1}.btn{border:0;border-radius:12px;padding:12px 18px;font-weight:700;cursor:pointer;color:#06101e;background:linear-gradient(100deg,#43dbf6,#a28bff);transition:transform .18s}.btn:hover{transform:translateY(-1px)}.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}.suggestions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:17px}.suggestions button{background:rgba(255,255,255,.035);border:1px solid var(--line);color:#aebbd2;border-radius:999px;padding:6px 11px;font-size:.76rem;cursor:pointer}.suggestions button:hover{border-color:rgba(80,213,240,.4);color:white}.main{padding:30px 0 95px}.layout{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.8fr);gap:20px;align-items:start}.panel{border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(17,28,51,.9),rgba(10,17,32,.92));overflow:hidden}.panel-head{padding:19px 21px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}.panel-title{font:600 1.08rem "Space Grotesk"}.sub{font-size:.73rem;color:#8495b1}.results{padding:5px 21px 18px}.result{padding:17px 0;border-bottom:1px solid rgba(164,187,228,.09)}.result:last-child{border-bottom:0}.result h3{font:600 1rem "Space Grotesk";margin:0 0 5px;color:#e7f5ff}.result h3 a:hover{color:#73e3fa}.result .url{font-size:.7rem;color:#62d8c1;overflow-wrap:anywhere}.result p{margin:6px 0 0;color:#a1aec5;font-size:.86rem;line-height:1.65}.result small{display:block;color:#7587a5;font-size:.68rem;margin-top:7px}.placeholder{padding:40px 24px;text-align:center;color:#8798b3}.placeholder .symbol{font-size:2rem;color:#64dff3;margin-bottom:10px}.right{display:grid;gap:16px}.ai-panel{padding:20px}.ai-title{display:flex;justify-content:space-between;align-items:center;gap:10px}.ai-title h2{font:600 1.08rem "Space Grotesk";margin:0}.pill{font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border:1px solid rgba(162,128,255,.25);background:rgba(140,102,255,.08);color:#c9baff;border-radius:999px}.ai-desc{color:#94a4bf;font-size:.82rem;margin:12px 0 16px}.ai-form textarea{width:100%;min-height:100px;resize:vertical;border:1px solid var(--line);background:#091326;color:#f4f7ff;border-radius:12px;padding:12px;outline:none}.ai-form textarea:focus{border-color:#5bcde6}.ai-form .btn{width:100%;margin-top:10px}.ai-note{color:#7e8da8;font-size:.7rem;margin-top:12px;line-height:1.6}.ai-answer{white-space:pre-wrap;color:#d5e2f7;font-size:.85rem;margin-top:15px;padding:13px;border-radius:12px;background:rgba(72,190,223,.06);border:1px solid rgba(72,190,223,.15);display:none}.brief{padding:20px}.brief h3{font:600 .95rem "Space Grotesk";margin:0 0 7px}.brief p{font-size:.78rem;color:#93a3be;margin:0;line-height:1.6}.brief-list{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:11px}.brief-list li{font-size:.76rem;color:#bdc9df;display:flex;gap:9px}.brief-list li:before{content:"✦";color:#57d9f1}.footnote{max-width:900px;margin:28px auto 0;text-align:center;font-size:.72rem;color:#72829d}.status{min-height:24px;color:#92ddea;font-size:.8rem;padding:0 3px}.bottom{padding:22px 0 28px;border-top:1px solid var(--line);color:#7687a2;font-size:.72rem}.bottom-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.bottom a:hover{color:#c9e8f4}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.right{grid-template-columns:1fr 1fr}.hero{padding-top:48px}}@media(max-width:570px){.wrap{width:calc(100% - 26px)}.search-box{flex-direction:column;background:transparent;border:0;box-shadow:none;padding:0}.search-box input{background:#101a30;border:1px solid var(--line);border-radius:12px;padding:15px}.search-box .btn{width:100%}.right{grid-template-columns:1fr}.panel-head{align-items:flex-start;flex-direction:column}.results{padding-inline:16px}}
+</style></head>
+<body>
+<header class="top"><div class="wrap top-inner"><a class="brand" href="/"><img src="/favicon.svg" alt=""><span>SHROME</span></a><a class="back" href="/">← Back to ecosystem</a></div></header>
+<section class="hero wrap">
+  <span class="tag"><i></i> Search preview · live public knowledge</span>
+  <h1>Find the signal.<br><span class="grad">Follow the idea.</span></h1>
+  <p>Explore public knowledge with SHROME Search, then organise the results into a research brief. This first preview searches Wikipedia, not the entire internet.</p>
+  <form class="search-box" id="search-form"><label class="sr-only" for="query">Search query</label><input id="query" type="search" minlength="2" maxlength="160" placeholder="Search a topic, question or idea…" autocomplete="off" required><button class="btn" type="submit" id="search-button">Search SHROME ↗</button></form>
+  <div class="suggestions"><button type="button" data-query="artificial intelligence">Artificial intelligence</button><button type="button" data-query="space exploration">Space exploration</button><button type="button" data-query="climate change">Climate change</button><button type="button" data-query="computer science">Computer science</button></div>
+</section>
+<main class="main wrap">
+  <div class="status" id="search-status" role="status" aria-live="polite">Try a search to explore the first connected SHROME product.</div>
+  <div class="layout">
+    <section class="panel" aria-label="Search results"><div class="panel-head"><div class="panel-title">Search results</div><div class="sub" id="result-meta">Public knowledge index · Wikipedia</div></div><div id="results" class="results"><div class="placeholder"><div class="symbol">⌕</div><strong>Your next discovery starts here.</strong><div>Search for a subject to see live results.</div></div></div></section>
+    <aside class="right">
+      <section class="panel ai-panel"><div class="ai-title"><h2>SHROME AI</h2><span class="pill">Early preview</span></div><p class="ai-desc">Ask a research question about your search. A private AI model connection is being prepared; it is not enabled on this public preview yet.</p><form class="ai-form" id="ai-form"><label class="sr-only" for="question">Ask SHROME AI a question</label><textarea id="question" maxlength="1200" placeholder="Ask about your search results…" required></textarea><button class="btn" id="ask-button" type="submit" disabled>Ask SHROME AI</button></form><div class="ai-answer" id="ai-answer" role="status" aria-live="polite"></div><p class="ai-note" id="ai-note">No prompt is sent to an AI provider in this preview. When enabled, the model key will stay on the server, never in browser code.</p></section>
+      <section class="panel brief"><h3>Source-led research brief</h3><p>A simple organiser for the results you find. This is a structured preview, not an AI-generated summary.</p><ul class="brief-list" id="brief-list"><li>Search a topic to collect source titles.</li><li>Review the original pages before relying on a result.</li><li>Use the source links to continue your research.</li></ul></section>
+    </aside>
+  </div>
+  <p class="footnote">Search results are provided by Wikipedia’s public MediaWiki API. Check each article’s attribution and licence details before reusing its content. SHROME is an independent preview and is not affiliated with the Wikimedia Foundation.</p>
+</main>
+<footer class="bottom"><div class="wrap bottom-inner"><span>© <span id="year"></span> SHROME · One ecosystem. Endless possibilities.</span><span><a href="/">Home</a> · <a href="/#contact">Contact</a></span></div></footer>
+<script>
+const form = document.querySelector("#search-form");
+const queryInput = document.querySelector("#query");
+const resultsEl = document.querySelector("#results");
+const statusEl = document.querySelector("#search-status");
+const metaEl = document.querySelector("#result-meta");
+const searchButton = document.querySelector("#search-button");
+const askButton = document.querySelector("#ask-button");
+const answerEl = document.querySelector("#ai-answer");
+const noteEl = document.querySelector("#ai-note");
+const briefList = document.querySelector("#brief-list");
+let latestResults = [];
+document.querySelector("#year").textContent = new Date().getFullYear();
+
+function cleanSnippet(html) {
+  const parsed = new DOMParser().parseFromString("<body>" + (html || "") + "</body>", "text/html");
+  return (parsed.body.textContent || "").replace(/\s+/g, " ").trim();
+}
+function make(tag, className, text) {
+  const el = document.createElement(tag);
+  if (className) el.className = className;
+  if (text !== undefined) el.textContent = text;
+  return el;
+}
+function renderResults(items) {
+  resultsEl.replaceChildren();
+  if (!items.length) {
+    const empty = make("div", "placeholder");
+    empty.append(make("div", "symbol", "⌕"), make("strong", "", "No matching pages found."), make("div", "", "Try a broader phrase or different keywords."));
+    resultsEl.append(empty);
+    return;
+  }
+  items.forEach(function (item) {
+    const article = make("article", "result");
+    const title = make("h3");
+    const link = make("a", "", item.title);
+    link.href = item.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    title.append(link);
+    article.append(title, make("div", "url", "wikipedia.org"), make("p", "", cleanSnippet(item.snippet)), make("small", "", (item.wordCount ? item.wordCount.toLocaleString() + " words · " : "") + "Open source article ↗"));
+    resultsEl.append(article);
+  });
+}
+function renderBrief(items) {
+  briefList.replaceChildren();
+  const lines = ["Your search returned " + items.length + " " + (items.length === 1 ? "result" : "results") + " in the public knowledge index."];
+  items.slice(0, 3).forEach(function (item, index) {
+    lines.push("Source " + (index + 1) + ": " + item.title + ". Review its original article for full context.");
+  });
+  lines.push("This organiser does not independently verify the claims in source pages.");
+  lines.forEach(function (line) { briefList.append(make("li", "", line)); });
+}
+async function search(query) {
+  const value = query.trim();
+  if (value.length < 2) return;
+  searchButton.disabled = true;
+  searchButton.textContent = "Searching…";
+  statusEl.textContent = "Searching public knowledge for “" + value + "”…";
+  metaEl.textContent = "Connecting to Wikipedia";
+  answerEl.style.display = "none";
+  try {
+    const response = await fetch("/api/search?q=" + encodeURIComponent(value), { headers: { "Accept": "application/json" } });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "Search could not be completed.");
+    latestResults = data.results || [];
+    renderResults(latestResults);
+    renderBrief(latestResults);
+    metaEl.textContent = data.resultCount + " results · Wikipedia";
+    statusEl.textContent = latestResults.length ? "Showing public knowledge results for “" + value + "”." : "No pages found for “" + value + "”.";
+    askButton.disabled = latestResults.length === 0;
+    noteEl.textContent = "AI model connection is not enabled on this preview.";
+  } catch (error) {
+    latestResults = [];
+    renderResults([]);
+    askButton.disabled = true;
+    metaEl.textContent = "Search unavailable";
+    statusEl.textContent = error.message || "Search is temporarily unavailable.";
+  } finally {
+    searchButton.disabled = false;
+    searchButton.textContent = "Search SHROME ↗";
+  }
+}
+form.addEventListener("submit", function (event) {
+  event.preventDefault();
+  search(queryInput.value);
+});
+document.querySelectorAll("[data-query]").forEach(function (button) {
+  button.addEventListener("click", function () {
+    queryInput.value = button.dataset.query;
+    search(queryInput.value);
+  });
+});
+document.querySelector("#ai-form").addEventListener("submit", async function (event) {
+  event.preventDefault();
+  const question = document.querySelector("#question").value.trim();
+  if (!question || !latestResults.length) return;
+  answerEl.style.display = "block";
+  answerEl.textContent = "Checking the SHROME AI connection…";
+  noteEl.textContent = "The request is sent only to the SHROME server endpoint. If no private model key is configured, the endpoint returns a clear unavailable message.";
+  askButton.disabled = true;
+  try {
+    const response = await fetch("/api/ai", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({
+        question: question,
+        sources: latestResults.slice(0, 5).map(function (item) {
+          return { title: item.title, extract: cleanSnippet(item.snippet), url: item.url };
+        })
+      })
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error || "AI is unavailable.");
+    answerEl.textContent = data.answer;
+    noteEl.textContent = "Answered by " + (data.model || "the configured SHROME AI model") + " using the displayed search results.";
+  } catch (error) {
+    answerEl.textContent = error.message || "SHROME AI is not available yet.";
+    noteEl.textContent = "No API key is exposed in this page. The AI model must be enabled through private Vercel environment settings, with usage limits reviewed first.";
+  } finally {
+    askButton.disabled = latestResults.length === 0;
+  }
+});
+</script></body></html>
